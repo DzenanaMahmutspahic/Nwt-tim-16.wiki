@@ -22,7 +22,7 @@ Zahtjevi i specifikacija aplikacije po modulima
 
  …
 
-2. Registracioni modul
+2 . Registracioni modul
 
 -Registracija na sistem
 
