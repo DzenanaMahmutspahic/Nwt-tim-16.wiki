@@ -26,7 +26,7 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 -Registracija na sistem
 
-3. Korisnički modul
+3 . Korisnički modul
 
 -Pregled trenutnog stanja računa
 
@@ -36,11 +36,11 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 ...
 
-4. Poslovni modul
+4 . Poslovni modul
 
 - Predaja dokumenata odgovarajućem vlasniku
 
-5. Nova narudžba štampanja
+5 . Nova narudžba štampanja
 
 - Niz koraka u svrhu štampanja dokumenta
 
@@ -52,4 +52,4 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 - Mogućnost dijeljenja dokumenta sa ostalim korisnicima
 
-6. Pregled najnovijih dokumenata i pretraga postojećih
+6 . Pregled najnovijih dokumenata i pretraga postojećih
