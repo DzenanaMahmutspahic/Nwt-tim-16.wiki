@@ -12,44 +12,44 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 1. Administrativni modul
 
-> Namijenjen za vođenje mreže poslovnica
+- Namijenjen za vođenje mreže poslovnica
 
-> Osnovne informacije o poslovanju svake poslovnice
+- Osnovne informacije o poslovanju svake poslovnice
 
-> Trenutno stanje zaliha
+- Trenutno stanje zaliha
 
-> Pregled korisnika
+- Pregled korisnika
 
-> …
+ …
 
 2. Registracioni modul
 
->Registracija na sistem
+-Registracija na sistem
 
 3. Korisnički modul
 
-> Pregled trenutnog stanja računa
+-Pregled trenutnog stanja računa
 
-> Poslovi printanja
+-Poslovi printanja
 
-> Uplata putem vaučera
+- Uplata putem vaučera
 
 ...
 
 4. Poslovni modul
 
-> Predaja dokumenata odgovarajućem vlasniku
+- Predaja dokumenata odgovarajućem vlasniku
 
 5. Nova narudžba štampanja
 
-> Niz koraka u svrhu štampanja dokumenta
+- Niz koraka u svrhu štampanja dokumenta
 
-Učitavanje dokumenta
+        Učitavanje dokumenta
 
-Odabir poslovnice
+        Odabir poslovnice
 
-detalji oko formata, broja kopija ...
+        detalji oko formata, broja kopija ...
 
-> Mogućnost dijeljenja dokumenta sa ostalim korisnicima
+- Mogućnost dijeljenja dokumenta sa ostalim korisnicima
 
 6. Pregled najnovijih dokumenata i pretraga postojećih
