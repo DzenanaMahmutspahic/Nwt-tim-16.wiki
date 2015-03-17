@@ -1,4 +1,4 @@
- **Online štamparija**
+![Formular 1](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/11056957_10205948553010199_948810016_n.jpg?oh=dfb7fb421415f7b176e10291705e29fe&oe=550B5FB2&__gda__=1426801222_97cf3a5fe79f4891d77d63397e8904dc) **Online štamparija**
 
 Online štamparija predstavlja web-aplikaciju koja pomaže u vođenju štamparskih poslovnica. Svaki registrovani korisnik ima profil na kojem se nalaze osnovni podaci o njemu te podaci o tome šta je radio u prethodnom periodu na mašinama, odnosno koje poslove je radio u štampariji.
 
