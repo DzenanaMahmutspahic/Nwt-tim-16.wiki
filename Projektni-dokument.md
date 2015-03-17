@@ -1,10 +1,8 @@
- **Online kopirnica**
+ **Online štamparija**
 
-Online kopirnica predstavlja web-aplikaciju koja pomaže u vođenju lanca štamparskih poslovnica. Svaki registrovani korisnik ima profil na kojem se nalaze osnovni podaci o njemu te trenutno stanje računa raspoloživog za usluge štampanja.
+Online štamparija predstavlja web-aplikaciju koja pomaže u vođenju štamparskih poslovnica. Svaki registrovani korisnik ima profil na kojem se nalaze osnovni podaci o njemu te podaci o tome šta je radio u prethodnom periodu na mašinama, odnosno koje poslove je radio u štampariji.
 
 Moguće je učitati novi dokument za štampu ili odštampati postojeći.
-
-Uplata na račun se vrši unošenjem nekog kôda koji se dobije u poslovnici.
 
 Aplikacija će koristiti ASP.NET tehnologuje sa MVC paternom za backend, SQL server bazu podataka a AngularJS,Bootstrap za frontend.
 
@@ -12,9 +10,9 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 1. Administrativni modul
 
-- Namijenjen za vođenje mreže poslovnica
+- Namijenjen za vođenje poslovnice
 
-- Osnovne informacije o poslovanju svake poslovnice
+- Osnovne informacije o poslovanju poslovnice
 
 - Trenutno stanje zaliha
 
@@ -24,32 +22,18 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 2 . Registracioni modul
 
--Registracija na sistem
+-Registracija na sistem (Podrazumijeva različite vrste korisnika: administrator, radnik u štampariji i slično)
 
 3 . Korisnički modul
 
--Pregled trenutnog stanja računa
+-Poslovi štampanja
 
--Poslovi printanja
+- Popunjavanje naloga, odnosno različtih formulara (podaci o poslovima štampanja i sl.)
 
-- Uplata putem vaučera
+- Označavanje posla završenim
 
 ...
 
-4 . Poslovni modul
+4 . Modul za menadzera
 
-- Predaja dokumenata odgovarajućem vlasniku
-
-5 . Nova narudžba štampanja
-
-- Niz koraka u svrhu štampanja dokumenta
-
-        Učitavanje dokumenta
-
-        Odabir poslovnice
-
-        detalji oko formata, broja kopija ...
-
-- Mogućnost dijeljenja dokumenta sa ostalim korisnicima
-
-6 . Pregled najnovijih dokumenata i pretraga postojećih
+-omogućiti praćenje štampanja (za svaki novi nalog koji se unese treba da se vidi ko je preuzeo posao, koliko će trajati izvršenje posla, kada je završen posao itd.)
