@@ -2,7 +2,7 @@
 
 Online štamparija predstavlja web-aplikaciju koja pomaže u vođenju štamparskih poslovnica. Svaki registrovani korisnik ima profil na kojem se nalaze osnovni podaci o njemu te podaci o tome šta je radio u prethodnom periodu na mašinama, odnosno koje poslove je radio u štampariji. Pored toga omogućeno je pregledanje izvještaja o poslovanju i kreiranje radnog naloga i prosljeđivanje istog radnicima.
 
-Aplikacija će koristiti ASP.NET tehnologuje sa MVC paternom za backend, SQL server bazu podataka a AngularJS,Bootstrap za frontend.
+Aplikacija će koristiti ASP.NET tehnologije sa MVC paternom za backend, SQL server bazu podataka a AngularJS,Bootstrap za frontend.
 
 Zahtjevi i specifikacija aplikacije po modulima
 
