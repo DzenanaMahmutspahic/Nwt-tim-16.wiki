@@ -1,8 +1,6 @@
 **Online štamparija**
 
-Online štamparija predstavlja web-aplikaciju koja pomaže u vođenju štamparskih poslovnica. Svaki registrovani korisnik ima profil na kojem se nalaze osnovni podaci o njemu te podaci o tome šta je radio u prethodnom periodu na mašinama, odnosno koje poslove je radio u štampariji.
-
-Moguće je učitati novi dokument za štampu ili odštampati postojeći.
+Online štamparija predstavlja web-aplikaciju koja pomaže u vođenju štamparskih poslovnica. Svaki registrovani korisnik ima profil na kojem se nalaze osnovni podaci o njemu te podaci o tome šta je radio u prethodnom periodu na mašinama, odnosno koje poslove je radio u štampariji. Pored toga omogućeno je pregledanje izvještaja o poslovanju i kreiranje radnog naloga i prosljeđivanje istog radnicima.
 
 Aplikacija će koristiti ASP.NET tehnologuje sa MVC paternom za backend, SQL server bazu podataka a AngularJS,Bootstrap za frontend.
 
@@ -14,26 +12,23 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 - Osnovne informacije o poslovanju poslovnice
 
-- Trenutno stanje zaliha
-
 - Pregled korisnika
 
- …
+- Omogućeno je praćenje štampanja (za svaki novi nalog koji se unese treba da se vidi ko je preuzeo posao, koliko će trajati izvršenje posla, kada je završen posao itd.)
 
 2 . Registracioni modul
 
 -Registracija na sistem (Podrazumijeva različite vrste korisnika: administrator, radnik u štampariji i slično)
 
-3 . Korisnički modul
+3 . Modul za radnika
 
--Poslovi štampanja
+- Preuzimanje posla
 
-- Popunjavanje naloga, odnosno različtih formulara (podaci o poslovima štampanja i sl.)
-
-- Označavanje posla završenim
-
-...
+- Promjena statusa posla
 
 4 . Modul za menadzera
 
--omogućiti praćenje štampanja (za svaki novi nalog koji se unese treba da se vidi ko je preuzeo posao, koliko će trajati izvršenje posla, kada je završen posao itd.)
+- Kreiranje radnog naloga na osnovu informacija o poslu
+
+- Prosljeđivanje radnog naloga radnicima
+
