@@ -36,19 +36,19 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 Use case dijagram koji oprikazuje funkcionalnosti sistema
 
-![usecase](http://pokit.org/get/?6f94cfb410e350716a940f3cd99daa92.jpg)
+![usecase](http://pokit.org/get/img/6f94cfb410e350716a940f3cd99daa92.jpg)
 
 Activity dijagram za funkcionalnost pregledanja izvještaja
 
-![prvi](http://pokit.org/get/?da418d020afaa9268d8585df4a85f774.jpg)
+![prvi](http://pokit.org/get/img/da418d020afaa9268d8585df4a85f774.jpg)
 
 Activity dijagram za funkcionalnost ugovaranja posla
 
-![drugi](http://pokit.org/get/?cbf49325b1576b07825389d8106bce2a.jpg)
+![drugi](http://pokit.org/get/img/cbf49325b1576b07825389d8106bce2a.jpg)
 
 Activity dijagram za funkcionalnost preuzimanja radnog naloga
 
-![drugi](http://pokit.org/get/?7d297f578a67a345d59f9c1c70aba39a.jpg)
+![drugi](http://pokit.org/get/img/7d297f578a67a345d59f9c1c70aba39a.jpg)
 
 
 
