@@ -30,7 +30,9 @@ Zahtjevi i specifikacija aplikacije po modulima
 
 - Kreiranje radnog naloga na osnovu informacija o poslu
 
-- Prosljeđivanje radnog naloga radnicima
+- Prosljeđivanje radnog naloga direktoru
+
+- Prosljeđivanje radnog naloga, nakon odobrenja direktora, radnicima.
 
 **UML dijagrami**
 
